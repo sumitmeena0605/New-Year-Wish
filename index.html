@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2025!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0e5d9a, #d1b391, #0de8ce);
+            color: #fff;
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .premium-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            color: #8B4513;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 14px;
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4);
+            animation: premium-glow 2s infinite alternate;
+            z-index: 10;
+        }
+        
+        @keyframes premium-glow {
+            from { box-shadow: 0 4px 15px rgba(255, 215, 0, 0.4); }
+            to { box-shadow: 0 4px 25px rgba(255, 215, 0, 0.7), 0 0 35px rgba(255, 215, 0, 0.3); }
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .main-text {
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 4.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #FFD700, #FF8C00, #FF1493);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: text-glow 3s ease-in-out infinite alternate;
+            text-shadow: 0 0 30px rgba(255, 20, 147, 0.5);
+        }
+        
+        @keyframes text-glow {
+            0% { text-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+            100% { text-shadow: 0 0 30px rgba(255, 20, 147, 0.8), 0 0 40px rgba(255, 20, 147, 0.6); }
+        }
+        
+        .emoji-section {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .emoji-container {
+            font-size: 4rem;
+            animation: float 4s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+        }
+        
+        .emoji-container:nth-child(2) {
+            animation-delay: 0.5s;
+        }
+        
+        .emoji-container:nth-child(3) {
+            animation-delay: 1s;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .message {
+            font-size: 2.2rem;
+            margin: 40px 0;
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+        
+        .smile-text {
+            color: #FFD700;
+            text-shadow: 0 0 10px #FFD700;
+            animation: smile-pulse 2s infinite;
+        }
+        
+        .heart-text {
+            color: #FF1493;
+            text-shadow: 0 0 10px #FF1493;
+            animation: heart-pulse 2s infinite;
+        }
+        
+        @keyframes smile-pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+        
+        @keyframes heart-pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .animation-area {
+            position: relative;
+            height: 300px;
+            width: 100%;
+            overflow: hidden;
+            margin-top: 30px;
+            border-radius: 20px;
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .firework {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #fff;
+            animation: firework-explode 2s forwards;
+        }
+        
+        @keyframes firework-explode {
+            0% { transform: translateY(300px); opacity: 1; }
+            100% { transform: translateY(0); opacity: 0; }
+        }
+        
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            opacity: 0.8;
+            animation: confetti-fall 5s linear infinite;
+        }
+        
+        @keyframes confetti-fall {
+            0% { transform: translateY(-100px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(300px) rotate(360deg); opacity: 0; }
+        }
+        
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background-color: #fff;
+            border-radius: 50%;
+            animation: sparkle-twinkle 1.5s infinite;
+        }
+        
+        @keyframes sparkle-twinkle {
+            0%, 100% { opacity: 0.3; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+        
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .countdown-item {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 15px;
+            border-radius: 15px;
+            min-width: 100px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .countdown-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #FFD700;
+            text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+        }
+        
+        .countdown-label {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 5px;
+            color: #aaa;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            padding: 20px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            h1 { font-size: 3rem; }
+            .message { font-size: 1.8rem; }
+            .emoji-container { font-size: 3rem; }
+            .countdown-item { min-width: 80px; padding: 12px; }
+            .countdown-value { font-size: 2rem; }
+        }
+        
+        @media (max-width: 480px) {
+            h1 { font-size: 2.5rem; }
+            .message { font-size: 1.5rem; }
+            .emoji-container { font-size: 2.5rem; }
+            .countdown { gap: 10px; }
+            .countdown-item { min-width: 70px; padding: 10px; }
+            .countdown-value { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="premium-badg">
+        <i class="fas fa-crown"></i> 
+    </div>
+    
+    <div class="container">
+        <div class="main-text">
+            <h1>Happy New Year 2026!</h1>
+            <div class="emoji-section">
+                <div class="emoji-container">🎉</div>
+                <div class="emoji-container">✨</div>
+                <div class="emoji-container">🥳</div>
+            </div>
+            <div class="message">
+                <span class="smile-text">Smile 😊</span> and spread 
+                <span class="heart-text">love ❤️</span> 
+                in this wonderful new year!
+            </div>
+        </div>
+        
+        <div class="animation-area" id="animationArea">
+            <!-- Fireworks, confetti and sparkles will be generated here -->
+        </div>
+        
+        <div class="countdown" id="countdown">
+            <div class="countdown-item">
+                <div class="countdown-value" id="days">00</div>
+                <div class="countdown-label">Days</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-value" id="hours">00</div>
+                <div class="countdown-label">Hours</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-value" id="minutes">00</div>
+                <div class="countdown-label">Minutes</div>
+            </div>
+            <div class="countdown-item">
+                <div class="countdown-value" id="seconds">00</div>
+                <div class="countdown-label">Seconds</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            Wishing you joy, success, and happiness throughout the year!<br><br>
+           ✨✨✨ Designed by Sumit ✨✨✨
+        </div>
+    </div>
+
+    <script>
+        // Create animated elements (fireworks, confetti, sparkles)
+        const animationArea = document.getElementById('animationArea');
+        
+        // Function to create a firework
+        function createFirework() {
+            const firework = document.createElement('div');
+            firework.classList.add('firework');
+            
+            // Random position
+            const leftPos = Math.random() * 100;
+            firework.style.left = leftPos + '%';
+            
+            // Random color
+            const colors = ['#FFD700', '#FF1493', '#00FFFF', '#7CFC00', '#FF8C00'];
+            const color = colors[Math.floor(Math.random() * colors.length)];
+            firework.style.backgroundColor = color;
+            firework.style.boxShadow = `0 0 10px ${color}, 0 0 20px ${color}`;
+            
+            // Random size
+            const size = 3 + Math.random() * 7;
+            firework.style.width = size + 'px';
+            firework.style.height = size + 'px';
+            
+            // Random animation duration
+            const duration = 1 + Math.random() * 1.5;
+            firework.style.animationDuration = duration + 's';
+            
+            animationArea.appendChild(firework);
+            
+            // Remove firework after animation completes
+            setTimeout(() => {
+                firework.remove();
+            }, duration * 1000);
+        }
+        
+        // Function to create confetti
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti');
+            
+            // Random position
+            const leftPos = Math.random() * 100;
+            confetti.style.left = leftPos + '%';
+            
+            // Random color
+            const colors = ['#FFD700', '#FF1493', '#00FFFF', '#7CFC00', '#FF8C00', '#9370DB'];
+            const color = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.backgroundColor = color;
+            
+            // Random size
+            const size = 5 + Math.random() * 10;
+            confetti.style.width = size + 'px';
+            confetti.style.height = size + 'px';
+            
+            // Random shape (rectangle or circle)
+            if (Math.random() > 0.5) {
+                confetti.style.borderRadius = '50%';
+            } else {
+                confetti.style.borderRadius = '0';
+            }
+            
+            // Random animation duration
+            const duration = 3 + Math.random() * 4;
+            confetti.style.animationDuration = duration + 's';
+            confetti.style.animationDelay = Math.random() * 2 + 's';
+            
+            animationArea.appendChild(confetti);
+            
+            // Remove confetti after animation completes
+            setTimeout(() => {
+                confetti.remove();
+            }, duration * 1000);
+        }
+        
+        // Function to create sparkles
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.classList.add('sparkle');
+            
+            // Random position
+            const leftPos = Math.random() * 100;
+            const topPos = Math.random() * 100;
+            sparkle.style.left = leftPos + '%';
+            sparkle.style.top = topPos + '%';
+            
+            // Random animation delay
+            sparkle.style.animationDelay = Math.random() * 2 + 's';
+            
+            animationArea.appendChild(sparkle);
+            
+            // Remove sparkle after animation completes
+            setTimeout(() => {
+                sparkle.remove();
+            }, 2000);
+        }
+        
+        // Create initial animations
+        for (let i = 0; i < 50; i++) {
+            setTimeout(() => {
+                createFirework();
+                createConfetti();
+                createSparkle();
+            }, i * 100);
+        }
+        
+        // Continue creating animations
+        setInterval(createFirework, 200);
+        setInterval(createConfetti, 300);
+        setInterval(createSparkle, 150);
+        
+        // Countdown timer for the new year (next year)
+        function updateCountdown() {
+            const now = new Date();
+            const currentYear = now.getFullYear();
+            const nextYear = currentYear + 1;
+            const newYear = new Date(`January 1, ${nextYear} 00:00:00`);
+            
+            const diff = newYear - now;
+            
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            document.getElementById('days').textContent = days.toString().padStart(2, '0');
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+        }
+        
+        // Update countdown every second
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+        
+        // Add click effect to create extra fireworks
+        document.addEventListener('click', function(e) {
+            for(let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const firework = document.createElement('div');
+                    firework.classList.add('firework');
+                    
+                    // Position at click location
+                    const x = e.clientX - animationArea.getBoundingClientRect().left;
+                    const y = e.clientY - animationArea.getBoundingClientRect().top;
+                    
+                    firework.style.left = x + 'px';
+                    firework.style.top = y + 'px';
+                    
+                    // Random color
+                    const colors = ['#FFD700', '#FF1493', '#00FFFF', '#7CFC00', '#FF8C00'];
+                    const color = colors[Math.floor(Math.random() * colors.length)];
+                    firework.style.backgroundColor = color;
+                    firework.style.boxShadow = `0 0 15px ${color}, 0 0 30px ${color}`;
+                    
+                    // Random size
+                    const size = 5 + Math.random() * 10;
+                    firework.style.width = size + 'px';
+                    firework.style.height = size + 'px';
+                    
+                    // Special animation for click
+                    firework.style.animation = 'firework-explode 1s forwards';
+                    
+                    animationArea.appendChild(firework);
+                    
+                    // Remove firework after animation completes
+                    setTimeout(() => {
+                        firework.remove();
+                    }, 1000);
+                }, i * 50);
+            }
+        });
+    </script>
+</body>
+</html>
